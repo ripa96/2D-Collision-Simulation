@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "ball.h": "c",
+        "iterator": "c",
+        "common.h": "c"
+    }
+}
